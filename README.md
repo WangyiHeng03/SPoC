@@ -1,6 +1,6 @@
 <div align="center">
 
-# SPoC
+<img src="assets/logo.png" alt="SPoC logo" width="220"/>
 
 ### *Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion*
 
@@ -61,6 +61,8 @@ SPoC combines offline pair-bank selection with selective positional and attentio
 
 ```text
 SPoC/
+├── assets/
+│   └── logo.png
 ├── docs/
 │   ├── teaser.jpg
 │   └── structure.jpg
@@ -259,4 +261,4 @@ If you use SPoC in your research, please cite our AAAI 2027 paper:
 
 ## 📌 License
 
-See [LICENSE](LICENSE) for the repository license. The adapted FLUX/Diffusers source files retain their Apache-2.0 notices. Model weights follow the license on the [FLUX-RS model page](https://huggingface.co/BxuanZ/FLUX-RS).
+This project is released under the [MIT License](LICENSE).
